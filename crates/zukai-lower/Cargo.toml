@@ -7,7 +7,7 @@ repository.workspace = true
 description = "zukai — lower DiagramSpec to the canonical SExpr IR (iac-forge)."
 
 [dependencies]
-zukai-model = { path = "../zukai-model", version = "0.0.1" }
+zukai-model = { workspace = true }
 # iac-forge owns the canonical SExpr IR every typescape citizen reduces to.
 # Path-dep into the sibling pleme-io repo;
 # cargo resolves its git deps (meimei / openapi-forge / takumi) from the

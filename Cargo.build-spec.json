@@ -17661,12 +17661,12 @@
   },
   "cargo_lock_sha256": "7e2e1d0ac11e864c4ae3ec7944295c6048142849ef1136c0f182398263fe24ed",
   "manifest_sha256": {
-    "Cargo.toml": "15d8f61cfc36d69ffa6b7f22ee0ee44f117826a07eea2d42793a25f3a323b599",
-    "crates/zukai-cli/Cargo.toml": "559ac2626908a6b81d852a90c4c103ba396720126bcdfe7a9513df49c45c7e0d",
+    "Cargo.toml": "20bc4ad0b0eb8a0b186ed2f8a208c7f5276574f0e06abf18145d69e497bb9311",
+    "crates/zukai-cli/Cargo.toml": "3147fb158cc4dbc0c5d90eabbb049592d14f170931d1123e437753b1bf1d1240",
     "crates/zukai-confluence/Cargo.toml": "ee58578d952064e05bd1d7713ece54c562cdd737e46119e76d17ef9e9eb8708a",
-    "crates/zukai-kata/Cargo.toml": "0d350dce8999416b0a5bc70982b28f2ec343f42cddfb97b282f6344d06025a4d",
-    "crates/zukai-lower/Cargo.toml": "0d5572dd087ca10c3d06ee006ccff1688db0de20516f97e14c75ccff252237bb",
+    "crates/zukai-kata/Cargo.toml": "982359fba70063ab5d988b0153bc3364aac26c5613c5f2f7ab7d0dffbdde3492",
+    "crates/zukai-lower/Cargo.toml": "a3fe07293b68345f05375a7b41fcf0838bab097ba5a8084af537811ea9959f6c",
     "crates/zukai-model/Cargo.toml": "4fa378d938c52aa3fe2ee26d0b2c8e8835f615194a3bef5f882af0a1686241b0",
-    "crates/zukai-render/Cargo.toml": "8fb6ee2b5ce1c9152643a69e4c2132b8eb26d25843323e937fa695f4a0cda9b6"
+    "crates/zukai-render/Cargo.toml": "96ed9067fdb4a145c0d6371245481f808e47367e3cd58af051048e81c36da726"
   }
 }
