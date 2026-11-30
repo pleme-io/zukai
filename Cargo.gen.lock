@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "cargo_lock_sha256": "7e2e1d0ac11e864c4ae3ec7944295c6048142849ef1136c0f182398263fe24ed",
+  "cargo_lock_sha256": "2ad1fb4b6474f20f8b1ed2c7c86b2eecfbcee94f1a7d86aa59a416a0cf0c11d7",
   "manifest_sha256": {
-    "Cargo.toml": "20bc4ad0b0eb8a0b186ed2f8a208c7f5276574f0e06abf18145d69e497bb9311",
+    "Cargo.toml": "45b3e2bffd712b8a9fa55ede5eac693b1ab8202a4ea5ecf59c4a96e8a7771cb8",
     "crates/zukai-cli/Cargo.toml": "3147fb158cc4dbc0c5d90eabbb049592d14f170931d1123e437753b1bf1d1240",
     "crates/zukai-confluence/Cargo.toml": "ee58578d952064e05bd1d7713ece54c562cdd737e46119e76d17ef9e9eb8708a",
     "crates/zukai-kata/Cargo.toml": "982359fba70063ab5d988b0153bc3364aac26c5613c5f2f7ab7d0dffbdde3492",
@@ -4477,7 +4477,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "zukai-cli-0.0.1": {
+      "zukai-cli-0.0.2": {
         "runtime_dependencies": [
           {
             "name": "clap",
@@ -4494,7 +4494,7 @@
           },
           {
             "name": "zukai_model",
-            "package_key": "zukai-model-0.0.1",
+            "package_key": "zukai-model-0.0.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4504,7 +4504,7 @@
           },
           {
             "name": "zukai_render",
-            "package_key": "zukai-render-0.0.1",
+            "package_key": "zukai-render-0.0.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4516,7 +4516,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "zukai-confluence-0.0.1": {
+      "zukai-confluence-0.0.2": {
         "runtime_dependencies": [
           {
             "name": "blue_lang_host",
@@ -4542,7 +4542,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "zukai-kata-0.0.1": {
+      "zukai-kata-0.0.2": {
         "runtime_dependencies": [
           {
             "name": "blue_lang_host",
@@ -4576,7 +4576,7 @@
           },
           {
             "name": "zukai_model",
-            "package_key": "zukai-model-0.0.1",
+            "package_key": "zukai-model-0.0.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4588,7 +4588,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "zukai-lower-0.0.1": {
+      "zukai-lower-0.0.2": {
         "runtime_dependencies": [
           {
             "name": "iac_forge",
@@ -4602,7 +4602,7 @@
           },
           {
             "name": "zukai_model",
-            "package_key": "zukai-model-0.0.1",
+            "package_key": "zukai-model-0.0.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4614,7 +4614,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "zukai-model-0.0.1": {
+      "zukai-model-0.0.2": {
         "runtime_dependencies": [
           {
             "name": "tatara_lisp",
@@ -4630,7 +4630,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "zukai-render-0.0.1": {
+      "zukai-render-0.0.2": {
         "runtime_dependencies": [
           {
             "name": "blake3",
@@ -4664,7 +4664,7 @@
           },
           {
             "name": "zukai_model",
-            "package_key": "zukai-model-0.0.1",
+            "package_key": "zukai-model-0.0.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -6957,7 +6957,7 @@
       "edition": "2021",
       "build_script": "build.rs"
     },
-    "zukai-cli-0.0.1": {
+    "zukai-cli-0.0.2": {
       "edition": "2021",
       "binaries": [
         {
@@ -6966,35 +6966,35 @@
         }
       ]
     },
-    "zukai-confluence-0.0.1": {
+    "zukai-confluence-0.0.2": {
       "edition": "2021",
       "lib_target": {
         "name": "zukai_confluence",
         "path": "src/lib.rs"
       }
     },
-    "zukai-kata-0.0.1": {
+    "zukai-kata-0.0.2": {
       "edition": "2021",
       "lib_target": {
         "name": "zukai_kata",
         "path": "src/lib.rs"
       }
     },
-    "zukai-lower-0.0.1": {
+    "zukai-lower-0.0.2": {
       "edition": "2021",
       "lib_target": {
         "name": "zukai_lower",
         "path": "src/lib.rs"
       }
     },
-    "zukai-model-0.0.1": {
+    "zukai-model-0.0.2": {
       "edition": "2021",
       "lib_target": {
         "name": "zukai_model",
         "path": "src/lib.rs"
       }
     },
-    "zukai-render-0.0.1": {
+    "zukai-render-0.0.2": {
       "edition": "2021",
       "lib_target": {
         "name": "zukai_render",

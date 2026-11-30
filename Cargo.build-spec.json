@@ -622,6 +622,16 @@
           "optional": false,
           "target": null,
           "tree": "target"
+        },
+        {
+          "name": "cpufeatures",
+          "package_key": "cpufeatures-0.3.0",
+          "kind": "normal",
+          "features": [],
+          "uses_default_features": true,
+          "optional": false,
+          "target": "cfg(any(target_arch = \"x86\", target_arch = \"x86_64\"))",
+          "tree": "target"
         }
       ],
       "build_dependencies": [
@@ -2825,48 +2835,7 @@
       "links": null,
       "binaries": [],
       "lib_target": null,
-      "runtime_dependencies": [
-        {
-          "name": "libc",
-          "package_key": "libc-0.2.186",
-          "kind": "normal",
-          "features": [],
-          "uses_default_features": false,
-          "optional": false,
-          "target": "aarch64-linux-android",
-          "tree": "target"
-        },
-        {
-          "name": "libc",
-          "package_key": "libc-0.2.186",
-          "kind": "normal",
-          "features": [],
-          "uses_default_features": false,
-          "optional": false,
-          "target": "cfg(all(target_arch = \"aarch64\", target_os = \"linux\"))",
-          "tree": "target"
-        },
-        {
-          "name": "libc",
-          "package_key": "libc-0.2.186",
-          "kind": "normal",
-          "features": [],
-          "uses_default_features": false,
-          "optional": false,
-          "target": "cfg(all(target_arch = \"aarch64\", target_vendor = \"apple\"))",
-          "tree": "target"
-        },
-        {
-          "name": "libc",
-          "package_key": "libc-0.2.186",
-          "kind": "normal",
-          "features": [],
-          "uses_default_features": false,
-          "optional": false,
-          "target": "cfg(all(target_arch = \"loongarch64\", target_os = \"linux\"))",
-          "tree": "target"
-        }
-      ],
+      "runtime_dependencies": [],
       "build_dependencies": [],
       "crate_renames": {},
       "build_rust_crate_args": {
@@ -3066,6 +3035,26 @@
           "optional": false,
           "target": null,
           "tree": "target"
+        },
+        {
+          "name": "cpufeatures",
+          "package_key": "cpufeatures-0.2.17",
+          "kind": "normal",
+          "features": [],
+          "uses_default_features": true,
+          "optional": false,
+          "target": "cfg(target_arch = \"x86_64\")",
+          "tree": "target"
+        },
+        {
+          "name": "curve25519_dalek_derive",
+          "package_key": "curve25519-dalek-derive-0.1.1",
+          "kind": "normal",
+          "features": [],
+          "uses_default_features": true,
+          "optional": false,
+          "target": "cfg(all(not(curve25519_dalek_backend = \"fiat\"), not(curve25519_dalek_backend = \"serial\"), target_arch = \"x86_64\"))",
+          "tree": "host"
         },
         {
           "name": "digest",
@@ -3926,6 +3915,16 @@
       "binaries": [],
       "lib_target": null,
       "runtime_dependencies": [
+        {
+          "name": "fontconfig_parser",
+          "package_key": "fontconfig-parser-0.5.8",
+          "kind": "normal",
+          "features": [],
+          "uses_default_features": false,
+          "optional": true,
+          "target": "cfg(all(unix, not(any(target_os = \"macos\", target_os = \"android\"))))",
+          "tree": "target"
+        },
         {
           "name": "log",
           "package_key": "log-0.4.30",
@@ -10642,9 +10641,9 @@
         "preBuild": "export CARGO_CRATE_NAME=zmij;"
       }
     },
-    "zukai-cli-0.0.1": {
+    "zukai-cli-0.0.2": {
       "name": "zukai-cli",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "edition": "2021",
       "source": {
         "kind": "path",
@@ -10677,7 +10676,7 @@
         },
         {
           "name": "zukai_model",
-          "package_key": "zukai-model-0.0.1",
+          "package_key": "zukai-model-0.0.2",
           "kind": "normal",
           "features": [],
           "uses_default_features": true,
@@ -10687,7 +10686,7 @@
         },
         {
           "name": "zukai_render",
-          "package_key": "zukai-render-0.0.1",
+          "package_key": "zukai-render-0.0.2",
           "kind": "normal",
           "features": [],
           "uses_default_features": true,
@@ -10700,31 +10699,31 @@
       "crate_renames": {
         "zukai-model": [
           {
-            "version": "0.0.1",
+            "version": "0.0.2",
             "rename": "zukai_model"
           }
         ],
         "zukai-render": [
           {
-            "version": "0.0.1",
+            "version": "0.0.2",
             "rename": "zukai_render"
           }
         ]
       },
       "build_rust_crate_args": {
         "crateName": "zukai-cli",
-        "version": "0.0.1",
+        "version": "0.0.2",
         "edition": "2021",
         "crateRenames": {
           "zukai-model": [
             {
-              "version": "0.0.1",
+              "version": "0.0.2",
               "rename": "zukai_model"
             }
           ],
           "zukai-render": [
             {
-              "version": "0.0.1",
+              "version": "0.0.2",
               "rename": "zukai_render"
             }
           ]
@@ -10733,9 +10732,9 @@
         "preBuild": "export CARGO_CRATE_NAME=zukai_cli;"
       }
     },
-    "zukai-confluence-0.0.1": {
+    "zukai-confluence-0.0.2": {
       "name": "zukai-confluence",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "edition": "2021",
       "source": {
         "kind": "path",
@@ -10789,7 +10788,7 @@
       },
       "build_rust_crate_args": {
         "crateName": "zukai-confluence",
-        "version": "0.0.1",
+        "version": "0.0.2",
         "edition": "2021",
         "crateRenames": {
           "blue-lang-host": [
@@ -10811,9 +10810,9 @@
         "preBuild": "export CARGO_CRATE_NAME=zukai_confluence;"
       }
     },
-    "zukai-kata-0.0.1": {
+    "zukai-kata-0.0.2": {
       "name": "zukai-kata",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "edition": "2021",
       "source": {
         "kind": "path",
@@ -10861,7 +10860,7 @@
         },
         {
           "name": "zukai_model",
-          "package_key": "zukai-model-0.0.1",
+          "package_key": "zukai-model-0.0.2",
           "kind": "normal",
           "features": [],
           "uses_default_features": true,
@@ -10892,14 +10891,14 @@
         ],
         "zukai-model": [
           {
-            "version": "0.0.1",
+            "version": "0.0.2",
             "rename": "zukai_model"
           }
         ]
       },
       "build_rust_crate_args": {
         "crateName": "zukai-kata",
-        "version": "0.0.1",
+        "version": "0.0.2",
         "edition": "2021",
         "crateRenames": {
           "blue-lang-host": [
@@ -10922,7 +10921,7 @@
           ],
           "zukai-model": [
             {
-              "version": "0.0.1",
+              "version": "0.0.2",
               "rename": "zukai_model"
             }
           ]
@@ -10933,9 +10932,9 @@
         "preBuild": "export CARGO_CRATE_NAME=zukai_kata;"
       }
     },
-    "zukai-lower-0.0.1": {
+    "zukai-lower-0.0.2": {
       "name": "zukai-lower",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "edition": "2021",
       "source": {
         "kind": "path",
@@ -10963,7 +10962,7 @@
         },
         {
           "name": "zukai_model",
-          "package_key": "zukai-model-0.0.1",
+          "package_key": "zukai-model-0.0.2",
           "kind": "normal",
           "features": [],
           "uses_default_features": true,
@@ -10982,14 +10981,14 @@
         ],
         "zukai-model": [
           {
-            "version": "0.0.1",
+            "version": "0.0.2",
             "rename": "zukai_model"
           }
         ]
       },
       "build_rust_crate_args": {
         "crateName": "zukai-lower",
-        "version": "0.0.1",
+        "version": "0.0.2",
         "edition": "2021",
         "crateRenames": {
           "iac-forge": [
@@ -11000,7 +10999,7 @@
           ],
           "zukai-model": [
             {
-              "version": "0.0.1",
+              "version": "0.0.2",
               "rename": "zukai_model"
             }
           ]
@@ -11011,9 +11010,9 @@
         "preBuild": "export CARGO_CRATE_NAME=zukai_lower;"
       }
     },
-    "zukai-model-0.0.1": {
+    "zukai-model-0.0.2": {
       "name": "zukai-model",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "edition": "2021",
       "source": {
         "kind": "path",
@@ -11051,7 +11050,7 @@
       },
       "build_rust_crate_args": {
         "crateName": "zukai-model",
-        "version": "0.0.1",
+        "version": "0.0.2",
         "edition": "2021",
         "crateRenames": {
           "tatara-lisp": [
@@ -11067,9 +11066,9 @@
         "preBuild": "export CARGO_CRATE_NAME=zukai_model;"
       }
     },
-    "zukai-render-0.0.1": {
+    "zukai-render-0.0.2": {
       "name": "zukai-render",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "edition": "2021",
       "source": {
         "kind": "path",
@@ -11117,7 +11116,7 @@
         },
         {
           "name": "zukai_model",
-          "package_key": "zukai-model-0.0.1",
+          "package_key": "zukai-model-0.0.2",
           "kind": "normal",
           "features": [],
           "uses_default_features": true,
@@ -11136,14 +11135,14 @@
         ],
         "zukai-model": [
           {
-            "version": "0.0.1",
+            "version": "0.0.2",
             "rename": "zukai_model"
           }
         ]
       },
       "build_rust_crate_args": {
         "crateName": "zukai-render",
-        "version": "0.0.1",
+        "version": "0.0.2",
         "edition": "2021",
         "crateRenames": {
           "ishou-tokens": [
@@ -11154,7 +11153,7 @@
           ],
           "zukai-model": [
             {
-              "version": "0.0.1",
+              "version": "0.0.2",
               "rename": "zukai_model"
             }
           ]
@@ -11262,14 +11261,14 @@
       }
     }
   },
-  "root_crate": "zukai-model-0.0.1",
+  "root_crate": "zukai-model-0.0.2",
   "workspace_members": [
-    "zukai-model-0.0.1",
-    "zukai-render-0.0.1",
-    "zukai-cli-0.0.1",
-    "zukai-lower-0.0.1",
-    "zukai-kata-0.0.1",
-    "zukai-confluence-0.0.1"
+    "zukai-model-0.0.2",
+    "zukai-render-0.0.2",
+    "zukai-cli-0.0.2",
+    "zukai-lower-0.0.2",
+    "zukai-kata-0.0.2",
+    "zukai-confluence-0.0.2"
   ],
   "flake_metadata": {
     "zukai-cli": {
@@ -15764,7 +15763,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "zukai-cli-0.0.1": {
+      "zukai-cli-0.0.2": {
         "runtime_dependencies": [
           {
             "name": "clap",
@@ -15781,7 +15780,7 @@
           },
           {
             "name": "zukai_model",
-            "package_key": "zukai-model-0.0.1",
+            "package_key": "zukai-model-0.0.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -15791,7 +15790,7 @@
           },
           {
             "name": "zukai_render",
-            "package_key": "zukai-render-0.0.1",
+            "package_key": "zukai-render-0.0.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -15803,7 +15802,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "zukai-confluence-0.0.1": {
+      "zukai-confluence-0.0.2": {
         "runtime_dependencies": [
           {
             "name": "blue_lang_host",
@@ -15829,7 +15828,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "zukai-kata-0.0.1": {
+      "zukai-kata-0.0.2": {
         "runtime_dependencies": [
           {
             "name": "blue_lang_host",
@@ -15863,7 +15862,7 @@
           },
           {
             "name": "zukai_model",
-            "package_key": "zukai-model-0.0.1",
+            "package_key": "zukai-model-0.0.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -15875,7 +15874,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "zukai-lower-0.0.1": {
+      "zukai-lower-0.0.2": {
         "runtime_dependencies": [
           {
             "name": "iac_forge",
@@ -15889,7 +15888,7 @@
           },
           {
             "name": "zukai_model",
-            "package_key": "zukai-model-0.0.1",
+            "package_key": "zukai-model-0.0.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -15901,7 +15900,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "zukai-model-0.0.1": {
+      "zukai-model-0.0.2": {
         "runtime_dependencies": [
           {
             "name": "tatara_lisp",
@@ -15917,7 +15916,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "zukai-render-0.0.1": {
+      "zukai-render-0.0.2": {
         "runtime_dependencies": [
           {
             "name": "blake3",
@@ -15951,7 +15950,7 @@
           },
           {
             "name": "zukai_model",
-            "package_key": "zukai-model-0.0.1",
+            "package_key": "zukai-model-0.0.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -17659,9 +17658,9 @@
       }
     }
   },
-  "cargo_lock_sha256": "7e2e1d0ac11e864c4ae3ec7944295c6048142849ef1136c0f182398263fe24ed",
+  "cargo_lock_sha256": "2ad1fb4b6474f20f8b1ed2c7c86b2eecfbcee94f1a7d86aa59a416a0cf0c11d7",
   "manifest_sha256": {
-    "Cargo.toml": "20bc4ad0b0eb8a0b186ed2f8a208c7f5276574f0e06abf18145d69e497bb9311",
+    "Cargo.toml": "45b3e2bffd712b8a9fa55ede5eac693b1ab8202a4ea5ecf59c4a96e8a7771cb8",
     "crates/zukai-cli/Cargo.toml": "3147fb158cc4dbc0c5d90eabbb049592d14f170931d1123e437753b1bf1d1240",
     "crates/zukai-confluence/Cargo.toml": "ee58578d952064e05bd1d7713ece54c562cdd737e46119e76d17ef9e9eb8708a",
     "crates/zukai-kata/Cargo.toml": "982359fba70063ab5d988b0153bc3364aac26c5613c5f2f7ab7d0dffbdde3492",
