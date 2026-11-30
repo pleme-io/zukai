@@ -4,7 +4,7 @@
   "manifest_sha256": {
     "Cargo.toml": "45b3e2bffd712b8a9fa55ede5eac693b1ab8202a4ea5ecf59c4a96e8a7771cb8",
     "crates/zukai-cli/Cargo.toml": "3147fb158cc4dbc0c5d90eabbb049592d14f170931d1123e437753b1bf1d1240",
-    "crates/zukai-confluence/Cargo.toml": "ee58578d952064e05bd1d7713ece54c562cdd737e46119e76d17ef9e9eb8708a",
+    "crates/zukai-confluence/Cargo.toml": "5701968a46a099f8e6473c7cc49b5f0a9ea93357f6e245a9048575620fc43a69",
     "crates/zukai-kata/Cargo.toml": "982359fba70063ab5d988b0153bc3364aac26c5613c5f2f7ab7d0dffbdde3492",
     "crates/zukai-lower/Cargo.toml": "a3fe07293b68345f05375a7b41fcf0838bab097ba5a8084af537811ea9959f6c",
     "crates/zukai-model/Cargo.toml": "4fa378d938c52aa3fe2ee26d0b2c8e8835f615194a3bef5f882af0a1686241b0",

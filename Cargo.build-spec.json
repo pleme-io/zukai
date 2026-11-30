@@ -622,16 +622,6 @@
           "optional": false,
           "target": null,
           "tree": "target"
-        },
-        {
-          "name": "cpufeatures",
-          "package_key": "cpufeatures-0.3.0",
-          "kind": "normal",
-          "features": [],
-          "uses_default_features": true,
-          "optional": false,
-          "target": "cfg(any(target_arch = \"x86\", target_arch = \"x86_64\"))",
-          "tree": "target"
         }
       ],
       "build_dependencies": [
@@ -2835,7 +2825,48 @@
       "links": null,
       "binaries": [],
       "lib_target": null,
-      "runtime_dependencies": [],
+      "runtime_dependencies": [
+        {
+          "name": "libc",
+          "package_key": "libc-0.2.186",
+          "kind": "normal",
+          "features": [],
+          "uses_default_features": false,
+          "optional": false,
+          "target": "aarch64-linux-android",
+          "tree": "target"
+        },
+        {
+          "name": "libc",
+          "package_key": "libc-0.2.186",
+          "kind": "normal",
+          "features": [],
+          "uses_default_features": false,
+          "optional": false,
+          "target": "cfg(all(target_arch = \"aarch64\", target_os = \"linux\"))",
+          "tree": "target"
+        },
+        {
+          "name": "libc",
+          "package_key": "libc-0.2.186",
+          "kind": "normal",
+          "features": [],
+          "uses_default_features": false,
+          "optional": false,
+          "target": "cfg(all(target_arch = \"aarch64\", target_vendor = \"apple\"))",
+          "tree": "target"
+        },
+        {
+          "name": "libc",
+          "package_key": "libc-0.2.186",
+          "kind": "normal",
+          "features": [],
+          "uses_default_features": false,
+          "optional": false,
+          "target": "cfg(all(target_arch = \"loongarch64\", target_os = \"linux\"))",
+          "tree": "target"
+        }
+      ],
       "build_dependencies": [],
       "crate_renames": {},
       "build_rust_crate_args": {
@@ -3035,26 +3066,6 @@
           "optional": false,
           "target": null,
           "tree": "target"
-        },
-        {
-          "name": "cpufeatures",
-          "package_key": "cpufeatures-0.2.17",
-          "kind": "normal",
-          "features": [],
-          "uses_default_features": true,
-          "optional": false,
-          "target": "cfg(target_arch = \"x86_64\")",
-          "tree": "target"
-        },
-        {
-          "name": "curve25519_dalek_derive",
-          "package_key": "curve25519-dalek-derive-0.1.1",
-          "kind": "normal",
-          "features": [],
-          "uses_default_features": true,
-          "optional": false,
-          "target": "cfg(all(not(curve25519_dalek_backend = \"fiat\"), not(curve25519_dalek_backend = \"serial\"), target_arch = \"x86_64\"))",
-          "tree": "host"
         },
         {
           "name": "digest",
@@ -3915,16 +3926,6 @@
       "binaries": [],
       "lib_target": null,
       "runtime_dependencies": [
-        {
-          "name": "fontconfig_parser",
-          "package_key": "fontconfig-parser-0.5.8",
-          "kind": "normal",
-          "features": [],
-          "uses_default_features": false,
-          "optional": true,
-          "target": "cfg(all(unix, not(any(target_os = \"macos\", target_os = \"android\"))))",
-          "tree": "target"
-        },
         {
           "name": "log",
           "package_key": "log-0.4.30",
@@ -11277,7 +11278,7 @@
     },
     "zukai-confluence": {
       "default_bin": null,
-      "repo": null
+      "repo": "pleme-io/zukai"
     },
     "zukai-kata": {
       "default_bin": null,
@@ -17662,7 +17663,7 @@
   "manifest_sha256": {
     "Cargo.toml": "45b3e2bffd712b8a9fa55ede5eac693b1ab8202a4ea5ecf59c4a96e8a7771cb8",
     "crates/zukai-cli/Cargo.toml": "3147fb158cc4dbc0c5d90eabbb049592d14f170931d1123e437753b1bf1d1240",
-    "crates/zukai-confluence/Cargo.toml": "ee58578d952064e05bd1d7713ece54c562cdd737e46119e76d17ef9e9eb8708a",
+    "crates/zukai-confluence/Cargo.toml": "5701968a46a099f8e6473c7cc49b5f0a9ea93357f6e245a9048575620fc43a69",
     "crates/zukai-kata/Cargo.toml": "982359fba70063ab5d988b0153bc3364aac26c5613c5f2f7ab7d0dffbdde3492",
     "crates/zukai-lower/Cargo.toml": "a3fe07293b68345f05375a7b41fcf0838bab097ba5a8084af537811ea9959f6c",
     "crates/zukai-model/Cargo.toml": "4fa378d938c52aa3fe2ee26d0b2c8e8835f615194a3bef5f882af0a1686241b0",

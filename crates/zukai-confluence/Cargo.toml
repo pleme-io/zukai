@@ -3,6 +3,8 @@ name = "zukai-confluence"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+repository.workspace = true
+description = "zukai — Confluence storage-XML primitives for documentation expression."
 
 [dependencies]
 tatara-lisp = "0.3.61"
