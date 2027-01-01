@@ -1,7 +1,13 @@
+@doc """
+default_two_region: A multi-region picture with nothing said but its title.
+"""
 def default_two_region()
   kata_multi_region({title: "T", subtitle: "S"})
 end
 
+@doc """
+parameterized_region: A multi-region picture with its own primary, replica and gateway.
+"""
 def parameterized_region()
   kata_multi_region(
     {
@@ -25,14 +31,23 @@ def parameterized_region()
   )
 end
 
+@doc """
+welcome_hero: A title picture.
+"""
 def welcome_hero()
   kata_hero({title: "W", subtitle: "to zukai"})
 end
 
+@doc """
+all_clear: A closing banner of success.
+"""
 def all_clear()
   kata_closing({label: "All clear", role: :success})
 end
 
+@doc """
+four_pillars: Four pillars, each in its own role.
+"""
 def four_pillars()
   kata_pillars(
     {
@@ -51,6 +66,9 @@ def four_pillars()
   )
 end
 
+@doc """
+three_services: One region with three services.
+"""
 def three_services()
   kata_service_tier(
     {
@@ -67,6 +85,9 @@ def three_services()
   )
 end
 
+@doc """
+three_layers: Three layers, one above the other.
+"""
 def three_layers()
   kata_architecture_layers(
     {
@@ -84,10 +105,16 @@ def three_layers()
   )
 end
 
+@doc """
+outbound_gateway: A client's gateway that only calls out.
+"""
 def outbound_gateway()
   kata_customer_gateway({label: "Client network — outbound only"})
 end
 
+@doc """
+sealed_exchange: A client that holds the keys and a service that sees only ciphertext.
+"""
 def sealed_exchange()
   kata_zero_knowledge(
     {
@@ -104,6 +131,9 @@ def sealed_exchange()
   )
 end
 
+@doc """
+failover_pair: A primary and its standby, with both ways between them.
+"""
 def failover_pair()
   kata_ha_failover(
     {
@@ -119,6 +149,9 @@ def failover_pair()
   )
 end
 
+@doc """
+three_replicas: A master with three replicas.
+"""
 def three_replicas()
   kata_read_replica_pair(
     {
@@ -137,6 +170,9 @@ def three_replicas()
   )
 end
 
+@doc """
+three_backends: An API that calls three backends.
+"""
 def three_backends()
   kata_api_fanout(
     {
@@ -155,6 +191,9 @@ def three_backends()
   )
 end
 
+@doc """
+status_decision: A decision with a good and a bad way out.
+"""
 def status_decision()
   kata_decision_branch(
     {
@@ -172,6 +211,9 @@ def status_decision()
   )
 end
 
+@doc """
+three_branch_tree: A root with three branches.
+"""
 def three_branch_tree()
   kata_tree_hierarchy(
     {
@@ -189,6 +231,9 @@ def three_branch_tree()
   )
 end
 
+@doc """
+dns_to_service: A request's road in three stages.
+"""
 def dns_to_service()
   kata_routing_detail(
     {
@@ -206,6 +251,9 @@ def dns_to_service()
   )
 end
 
+@doc """
+hot_warm_cold: Three tiers of data, from the newest to the oldest.
+"""
 def hot_warm_cold()
   kata_data_tier(
     {
@@ -223,6 +271,9 @@ def hot_warm_cold()
   )
 end
 
+@doc """
+cutover_timeline: Three events on one line of time.
+"""
 def cutover_timeline()
   kata_event_timeline(
     {
@@ -238,6 +289,9 @@ def cutover_timeline()
   )
 end
 
+@doc """
+request_response: A request and its answer between two sides.
+"""
 def request_response()
   kata_interaction_lane(
     {
@@ -258,14 +312,25 @@ def request_response()
   )
 end
 
+@doc """
+ids_of: The id of every form.
+
+    ids_of([{id: "a"}]) #=> ["a"]
+"""
 def ids_of(forms)
   map((f) -> f[:id], forms)
 end
 
+@doc """
+misspelled_hero: A title picture with a misspelled field, which must be refused.
+"""
 def misspelled_hero()
   kata_hero({title: "W", subtitel: "typo"})
 end
 
+@doc """
+unknown_role: A banner with a role nobody knows, which must be refused.
+"""
 def unknown_role()
   kata_closing({label: "x", role: :purple})
 end
